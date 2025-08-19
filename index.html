@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image/PDF Text Extractor and Translator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/tesseract.js@v6.0.0/dist/tesseract.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.6.347/pdf.min.js"></script>
+    <script src="https://unpkg.com/docx@8.5.0/build/index.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Upload Image or PDF</h1>
+        <p>Extract text from an image or PDF, translate it to English, and download the result.</p>
+
+        <div class="upload-section">
+            <input type="file" id="file-input" accept="image/*,application/pdf">
+            <label for="file-input" class="file-label">Choose File</label>
+        </div>
+
+        <div class="content-display">
+            <div id="file-preview-container">
+                <p>Your file will be displayed here.</p>
+            </div>
+            <div id="extracted-text-container">
+                <p>Extracted and translated text will appear here.</p>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button id="process-btn">Translate to English</button>
+            <button id="download-word-btn" disabled>Download as Word</button>
+            <button id="download-excel-btn" disabled>Download as Excel</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
